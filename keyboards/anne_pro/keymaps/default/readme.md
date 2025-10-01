@@ -6,7 +6,7 @@ This keymap is the default Windows keymap supplied on the original Anne Pro
 firmware. However the interface for Bluetooth is changed slightly.
 
 ### Bluetooth
-To enable the Bluetooht layer press `FN+B`.
+To enable the Bluetooth layer press `FN+B`.
 
 While in the Bluetooth layer:
 - `ESC` - Exit Bluetooth layer
