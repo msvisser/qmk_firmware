@@ -159,7 +159,7 @@ bool process_record_kb(uint16_t keycode, keyrecord_t *record) {
 
 /* Initialize custom keyboard features */
 void keyboard_pre_init_kb(void) {
-    /* Initialize the ligthing controller */
+    /* Initialize the lighting controller */
     anne_pro_lighting_init();
     /* Initialize the bluetooth controller */
     anne_pro_bluetooth_init();
